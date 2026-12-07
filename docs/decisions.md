@@ -51,7 +51,7 @@ Each entry gives the reason. The owner made these choices on 2026-10-18.
 ## The assets of GANGFORT
 
 - **The repository is public and holds no file of GANGFORT.** The licence
-  of the new code is CC BY-NC 4.0. The art, the sounds, the fonts, the maps, and the
+  of the new code is GPL-3.0-or-later. The art, the sounds, the fonts, the maps, and the
   text of GANGFORT belong to their owners.
 - **The app reads the assets from the APK of the owner of the phone.** The
   owner copies the APK of GANGFORT 2.1 to
